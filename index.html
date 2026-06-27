@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oracle Store - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ============ HEADER / HERO ============ -->
+    <header class="header header-home" id="header-home">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="nav-logo">
+                    <img src="images/logo-white.png" alt="Oracle Store" class="logo-img">
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="product.html" class="nav-link">Products</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li class="nav-item"><a href="account.html" class="nav-link">Account</a></li>
+                    <li class="nav-item">
+                        <a href="cart.html" class="nav-link cart-link">
+                            <img src="images/cart.png" alt="Cart" class="cart-icon">
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item nav-close" id="navClose">
+                        <span>&larr; Back</span>
+                    </li>
+                </ul>
+                <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                    <img src="images/menu.png" alt="Menu" class="menu-icon">
+                </button>
+            </nav>
+        </div>
+
+        <div class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Give Your Workout A New Style!</h1>
+                        <p class="hero-text">Success isn't always about greatness. It is about consistency. Consistent hard work gains success. Greatness will come.</p>
+                        <a href="product.html" class="btn btn-primary">
+                            Explore Now <span class="btn-arrow">&rarr;</span>
+                        </a>
+                    </div>
+                    <div class="hero-image">
+                        <img src="images/image1.png" alt="Featured Product" class="hero-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============ CATEGORIES ============ -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="categories-grid">
+                <a href="product.html" class="category-card">
+                    <img src="images/category-3.jpg" alt="Category Sports" class="category-img">
+                    <div class="category-overlay">
+                        <h3>Sports Wear</h3>
+                        <span>Shop Now &rarr;</span>
+                    </div>
+                </a>
+                <a href="product.html" class="category-card">
+                    <img src="images/category-1.jpg" alt="Category Fashion" class="category-img">
+                    <div class="category-overlay">
+                        <h3>Fashion</h3>
+                        <span>Shop Now &rarr;</span>
+                    </div>
+                </a>
+                <a href="product.html" class="category-card">
+                    <img src="images/category-2.jpg" alt="Category Accessories" class="category-img">
+                    <div class="category-overlay">
+                        <h3>Accessories</h3>
+                        <span>Shop Now &rarr;</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FEATURED PRODUCTS ============ -->
+    <section class="products-section" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Products</h2>
+                <div class="title-bar"></div>
+            </div>
+            <div class="products-grid">
+                <a href="product1.html" class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-1.jpg" alt="Red Printed T-Shirt" class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Cart">&#128722;</button>
+                            <button class="action-btn" title="Quick View">&#128065;</button>
+                            <button class="action-btn wishlist-btn" title="Wishlist">&#9825;</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Red Printed T-Shirt</h3>
+                        <div class="product-rating">
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star">&#9733;</span>
+                        </div>
+                        <p class="product-price">$50.00</p>
+                    </div>
+                </a>
+                <a href="#" class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-2.jpg" alt="HRX Sports Shoes" class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Cart">&#128722;</button>
+                            <button class="action-btn" title="Quick View">&#128065;</button>
+                            <button class="action-btn wishlist-btn" title="Wishlist">&#9825;</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">HRX Sports Shoes</h3>
+                        <div class="product-rating">
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                        </div>
+                        <p class="product-price">$75.00</p>
+                    </div>
+                </a>
+                <a href="#" class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-3.jpg" alt="HRX Gray Trackpants" class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Cart">&#128722;</button>
+                            <button class="action-btn" title="Quick View">&#128065;</button>
+                            <button class="action-btn wishlist-btn" title="Wishlist">&#9825;</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">HRX Gray Trackpants</h3>
+                        <div class="product-rating">
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star">&#9733;</span>
+                        </div>
+                        <p class="product-price">$40.00</p>
+                    </div>
+                </a>
+                <a href="#" class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-4.jpg" alt="Blue Printed T-Shirt" class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Cart">&#128722;</button>
+                            <button class="action-btn" title="Quick View">&#128065;</button>
+                            <button class="action-btn wishlist-btn" title="Wishlist">&#9825;</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Blue Printed T-Shirt</h3>
+                        <div class="product-rating">
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star">&#9733;</span>
+                        </div>
+                        <p class="product-price">$55.00</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ LATEST PRODUCTS ============ -->
+    <section class="products-section" id="latest">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Latest Products</h2>
+                <div class="title-bar"></div>
+            </div>
+            <div class="products-grid">
+                <a href="#" class="product-card">
+                    <div class="product-img-wrap">
+                        <span class="product-badge badge-new">New</span>
+                        <img src="images/product-5.jpg" alt="Red Printed T-Shirt" class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Cart">&#128722;</button>
+                            <button class="action-btn" title="Quick View">&#128065;</button>
+                            <button class="action-btn wishlist-btn" title="Wishlist">&#9825;</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Red Printed T-Shirt</h3>
+                        <div class="product-rating">
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star">&#9733;</span>
+                        </div>
+                        <p class="product-price">$50.00</p>
+                    </div>
+                </a>
+                <a href="#" class="product-card">
+                    <div class="product-img-wrap">
+                        <span class="product-badge badge-new">New</span>
+                        <img src="images/product-6.jpg" alt="HRX Sports Shoes" class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Cart">&#128722;</button>
+                            <button class="action-btn" title="Quick View">&#128065;</button>
+                            <button class="action-btn wishlist-btn" title="Wishlist">&#9825;</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">HRX Sports Shoes</h3>
+                        <div class="product-rating">
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                        </div>
+                        <p class="product-price">$75.00</p>
+                    </div>
+                </a>
+                <a href="#" class="product-card">
+                    <div class="product-img-wrap">
+                        <span class="product-badge badge-new">New</span>
+                        <img src="images/product-7.jpg" alt="HRX Gray Trackpants" class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Cart">&#128722;</button>
+                            <button class="action-btn" title="Quick View">&#128065;</button>
+                            <button class="action-btn wishlist-btn" title="Wishlist">&#9825;</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">HRX Gray Trackpants</h3>
+                        <div class="product-rating">
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star">&#9733;</span>
+                        </div>
+                        <p class="product-price">$40.00</p>
+                    </div>
+                </a>
+                <a href="#" class="product-card">
+                    <div class="product-img-wrap">
+                        <span class="product-badge badge-new">New</span>
+                        <img src="images/product-8.jpg" alt="Blue Printed T-Shirt" class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Cart">&#128722;</button>
+                            <button class="action-btn" title="Quick View">&#128065;</button>
+                            <button class="action-btn wishlist-btn" title="Wishlist">&#9825;</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Blue Printed T-Shirt</h3>
+                        <div class="product-rating">
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star">&#9733;</span>
+                        </div>
+                        <p class="product-price">$55.00</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="products-grid" style="margin-top: 40px;">
+                <a href="#" class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-9.jpg" alt="Product" class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Cart">&#128722;</button>
+                            <button class="action-btn" title="Quick View">&#128065;</button>
+                            <button class="action-btn wishlist-btn" title="Wishlist">&#9825;</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Red Printed T-Shirt</h3>
+                        <div class="product-rating">
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star">&#9733;</span>
+                        </div>
+                        <p class="product-price">$50.00</p>
+                    </div>
+                </a>
+                <a href="#" class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-10.jpg" alt="Product" class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Cart">&#128722;</button>
+                            <button class="action-btn" title="Quick View">&#128065;</button>
+                            <button class="action-btn wishlist-btn" title="Wishlist">&#9825;</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">HRX Sports Shoes</h3>
+                        <div class="product-rating">
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                        </div>
+                        <p class="product-price">$75.00</p>
+                    </div>
+                </a>
+                <a href="#" class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-11.jpg" alt="Product" class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Cart">&#128722;</button>
+                            <button class="action-btn" title="Quick View">&#128065;</button>
+                            <button class="action-btn wishlist-btn" title="Wishlist">&#9825;</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">HRX Gray Trackpants</h3>
+                        <div class="product-rating">
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star">&#9733;</span>
+                        </div>
+                        <p class="product-price">$40.00</p>
+                    </div>
+                </a>
+                <a href="#" class="product-card">
+                    <div class="product-img-wrap">
+                        <span class="product-badge badge-sale">-20%</span>
+                        <img src="images/product-12.jpg" alt="Product" class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Cart">&#128722;</button>
+                            <button class="action-btn" title="Quick View">&#128065;</button>
+                            <button class="action-btn wishlist-btn" title="Wishlist">&#9825;</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Blue Printed T-Shirt</h3>
+                        <div class="product-rating">
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star filled">&#9733;</span>
+                            <span class="star">&#9733;</span>
+                        </div>
+                        <p class="product-price">$55.00</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EXCLUSIVE BANNER ============ -->
+    <section class="exclusive-banner" id="exclusive">
+        <div class="container">
+            <div class="exclusive-grid">
+                <div class="exclusive-image">
+                    <img src="images/exclusive.png" alt="Smart Band 4" class="exclusive-img">
+                </div>
+                <div class="exclusive-content">
+                    <p class="exclusive-label">Exclusively Available on Oracle Store</p>
+                    <h2 class="exclusive-title">Smart Band 4</h2>
+                    <p class="exclusive-desc">The Mi Smart Band 4 features a 39.9% larger (than Mi Band 3) AMOLED color full-touch display with adjustable brightness, so everything is clear as can be.</p>
+                    <a href="#" class="btn btn-primary">
+                        Buy Now <span class="btn-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="title-bar"></div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">&#10077;</div>
+                    <p class="testimonial-text">Lorem Ipsum is simply dummy text of the printing and the typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+                    <div class="testimonial-stars">
+                        <span class="star filled">&#9733;</span>
+                        <span class="star filled">&#9733;</span>
+                        <span class="star filled">&#9733;</span>
+                        <span class="star filled">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/user-1.png" alt="Sean Parker" class="author-img">
+                        <div class="author-info">
+                            <h4>Sean Parker</h4>
+                            <p>Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">&#10077;</div>
+                    <p class="testimonial-text">Lorem Ipsum is simply dummy text of the printing and the typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+                    <div class="testimonial-stars">
+                        <span class="star filled">&#9733;</span>
+                        <span class="star filled">&#9733;</span>
+                        <span class="star filled">&#9733;</span>
+                        <span class="star filled">&#9733;</span>
+                        <span class="star filled">&#9733;</span>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/user-2.png" alt="Mike Smith" class="author-img">
+                        <div class="author-info">
+                            <h4>Mike Smith</h4>
+                            <p>Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">&#10077;</div>
+                    <p class="testimonial-text">Lorem Ipsum is simply dummy text of the printing and the typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+                    <div class="testimonial-stars">
+                        <span class="star filled">&#9733;</span>
+                        <span class="star filled">&#9733;</span>
+                        <span class="star filled">&#9733;</span>
+                        <span class="star filled">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/user-3.png" alt="Mabel Joe" class="author-img">
+                        <div class="author-info">
+                            <h4>Mabel Joe</h4>
+                            <p>Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ BRANDS ============ -->
+    <section class="brands">
+        <div class="container">
+            <div class="brands-grid">
+                <div class="brand-item">
+                    <img src="images/logo-godrej.png" alt="Godrej">
+                </div>
+                <div class="brand-item">
+                    <img src="images/logo-oppo.png" alt="Oppo">
+                </div>
+                <div class="brand-item">
+                    <img src="images/logo-coca-cola.png" alt="Coca Cola">
+                </div>
+                <div class="brand-item">
+                    <img src="images/logo-paypal.png" alt="PayPal">
+                </div>
+                <div class="brand-item">
+                    <img src="images/logo-philips.png" alt="Philips">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-heading">Download Our App</h3>
+                    <p class="footer-text">Download App for Android and iOS mobile phones.</p>
+                    <div class="app-badges">
+                        <a href="#"><img src="images/play-store.png" alt="Google Play Store" class="app-badge"></a>
+                        <a href="#"><img src="images/app-store.png" alt="Apple App Store" class="app-badge"></a>
+                    </div>
+                </div>
+                <div class="footer-col footer-brand">
+                    <img src="images/logo-white.png" alt="Oracle Store" class="footer-logo">
+                    <p class="footer-text">Our purpose is to sustainably make the pleasure and benefits of sport accessible to the many.</p>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-heading">Useful Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Coupons</a></li>
+                        <li><a href="#">Blog Post</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Join Affiliate</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-heading">Follow Us</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright &copy; 2026 Oracle Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ BACK TO TOP ============ -->
+    <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top">&#8679;</a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

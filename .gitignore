@@ -1,0 +1,15 @@
+# System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+
+# Node modules (if you ever add any)
+node_modules/
+
+# Environment files
+.env
+.env.local
